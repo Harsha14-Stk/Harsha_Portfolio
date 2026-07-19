@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0c0d;
+  color: #d8d4c8;
+}
+
+::selection {
+  background: #ffb400;
+  color: #0a0c0d;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #ffb400;
+  outline-offset: 2px;
+}
+
+/* Terminal input has its own caret/cursor cue — skip the ring here */
+.term-input:focus-visible {
+  outline: none;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .cursor-blink {
+    animation: none;
+    opacity: 1;
+  }
+}
