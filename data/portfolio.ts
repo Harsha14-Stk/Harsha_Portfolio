@@ -1,5 +1,3 @@
-import { desc, path } from "framer-motion/m"
-
 export const data = {
   name: "Harsha R P",
   role: "Aspiring Software Engineer",
