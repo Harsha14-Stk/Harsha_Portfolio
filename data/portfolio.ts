@@ -9,7 +9,7 @@ export const data = {
     phone: "+91 7892074124",
     location: "Mysuru, Karnataka, India",
     github: "https://github.com/Harsha14-Stk",
-    linkedin: "www.linkedin.com/in/harsharp-stk14",
+    linkedin: "https://www.linkedin.com/in/harsharp-stk14/",
     resume: "/HARSHA Resume.pdf",
   },
   education: [
